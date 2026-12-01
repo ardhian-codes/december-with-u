@@ -36,8 +36,8 @@ Karena aplikasi ini dibangun dalam satu file mandiri (*single-file HTML*), kamu 
 ## 🔑 Panduan Penggunaan
 
 1. **Masuk ke Aplikasi:**
-   - Masukkan `ian` atau `aza` pada kolom **username**.
-   - Masukkan kata sandi pada kolom **password**, lalu tekan **Buka dunia kami**.
+   - Masukkan `debugK.id` atau `GembrotL.id` pada kolom **username**.
+   - Masukkan kata sandi pada kolom **password**, lalu tekan **Our December**.
 2. **Membuka Surat:**
    - Masuk ke menu **Love Letters** melalui beranda atau bilah navigasi bawah.
    - Sentuh salah satu amplop untuk melihat animasi pembukaan surat dan membaca isinya.
@@ -71,7 +71,7 @@ Jika ingin menggunakan proyek Firebase milikmu sendiri, cukup ganti nilai `datab
 
 ```javascript
 firebase.initializeApp({
-  databaseURL: "https://NAMA-PROJECT-KAMU.firebaseio.com/"
+  databaseURL: "https://december-with-you-default-rtdb.firebaseio.com/"
 });
 ```
 
